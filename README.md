@@ -78,5 +78,3 @@ npm run android
 ⚖️ Yasal Uyarı
 
 Bu proje tamamen eğitim ve kişisel geliştirme amacıyla oluşturulmuştur.
-
-Pokémon adı, karakterleri, görselleri ve ilgili tüm marka hakları Nintendo, Game Freak ve The Pokémon Company'ye aittir. Bu proje söz konusu şirketlerle bağlantılı, onlar tarafından desteklenen veya resmî bir Pokémon ürünü değildir.
