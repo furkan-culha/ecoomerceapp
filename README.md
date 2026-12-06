@@ -46,8 +46,8 @@ Projeyi yerelde çalıştırmak için Node.js `>= 22.11.0` ve React Native ortam
 1. Repoyu klonlayın ve bağımlılıkları kurun:
 
 ```bash
-git clone <repo-url>
-cd EmmorceApp
+git clone https://github.com/furkan-culha/ecoomerceapp
+cd ecoomerceapp
 npm install
 ```
 
@@ -73,3 +73,10 @@ npm run ios
 # Android
 npm run android
 ```
+
+
+⚖️ Yasal Uyarı
+
+Bu proje tamamen eğitim ve kişisel geliştirme amacıyla oluşturulmuştur.
+
+Pokémon adı, karakterleri, görselleri ve ilgili tüm marka hakları Nintendo, Game Freak ve The Pokémon Company'ye aittir. Bu proje söz konusu şirketlerle bağlantılı, onlar tarafından desteklenen veya resmî bir Pokémon ürünü değildir.
